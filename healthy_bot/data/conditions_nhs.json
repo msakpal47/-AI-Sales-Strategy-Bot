@@ -1,0 +1,22 @@
+[
+  {
+    "condition": "fever",
+    "description": "A temporary rise in body temperature often due to infection...",
+    "self_care": [
+      "Rest well",
+      "Drink plenty of fluids",
+      "Use a cool compress"
+    ],
+    "seek_help": "Seek medical help if fever > 3 days or above 39°C"
+  },
+  {
+    "condition": "cold",
+    "description": "Common cold causes sneezing, congestion and sore throat...",
+    "self_care": [
+      "Stay hydrated",
+      "Rest",
+      "Use saline nasal spray"
+    ],
+    "seek_help": "Seek help if symptoms worsen or breathing becomes difficult"
+  }
+]
