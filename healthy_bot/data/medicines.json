@@ -1,0 +1,16 @@
+[
+  {
+    "name": "paracetamol",
+    "uses": "Pain relief and fever reduction",
+    "side_effects": "Nausea, rash (rare)",
+    "dosage": "500mg–1000mg every 6–8 hours",
+    "url": "https://www.drugs.com/paracetamol.html"
+  },
+  {
+    "name": "ibuprofen",
+    "uses": "Pain, inflammation, fever",
+    "side_effects": "Stomach upset, dizziness",
+    "dosage": "200mg–400mg every 6–8 hours",
+    "url": "https://www.drugs.com/ibuprofen.html"
+  }
+]

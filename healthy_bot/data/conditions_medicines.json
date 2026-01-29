@@ -1,0 +1,12 @@
+[
+  {
+    "condition": "cold",
+    "medicines": ["Paracetamol", "Cetirizine"],
+    "home_remedies": [
+      "Steam inhalation",
+      "Drink warm fluids",
+      "Rest properly"
+    ],
+    "nhs_link": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/common-cold"
+  }
+]
